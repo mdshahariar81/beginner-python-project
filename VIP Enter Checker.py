@@ -1,5 +1,5 @@
 # VIP Enter Checker
-vip_members = ["shahariar", "abir", "sujoy", "sabbir", "rari"]
+vip_members = ["shahariar", "abir", "sujoy", "sabbir", "rari", "tanvir"]
 name = input("Enter Your Name: ").lower()
 age = int(input("Enter your age: "))
 if age >= 18 and name in vip_members:
